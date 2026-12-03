@@ -206,3 +206,9 @@ VALUES
 ('MAC', 'Macau', NULL),
 ('TWN', 'Chinese Taipei', NULL),
 ('PUR', 'Puerto Rico', NULL);
+
+UPDATE c
+SET c.Image = FlagFile.BulkColumn
+FROM Countries AS c
+CROSS APPLY OPENROWSET(BULK 'Path/Of/Flag/Image.png', SINGLE_BLOB) AS FlagFile
+WHERE c.Country_Code = 'BGR';
