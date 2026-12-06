@@ -1,0 +1,22 @@
+INSERT INTO Standing (ClubID, LeagueID, Position, [Stats])
+VALUES
+(1,  1, 1,  '{"played": 12, "won": 9, "drawn": 2, "lost": 1, "goals_for": 19, "goals_against": 9,  "goal_difference": 10,  "points": 29}'),
+(14, 1, 2,  '{"played": 12, "won": 7, "drawn": 2, "lost": 3, "goals_for": 24, "goals_against": 16, "goal_difference": 8,   "points": 23}'),
+(5,  1, 3,  '{"played": 12, "won": 7, "drawn": 1, "lost": 4, "goals_for": 26, "goals_against": 10, "goal_difference": 16,  "points": 22}'),
+(13, 1, 4,  '{"played": 12, "won": 6, "drawn": 4, "lost": 2, "goals_for": 19, "goals_against": 11, "goal_difference": 8,   "points": 22}'),
+(3,  1, 5,  '{"played": 12, "won": 6, "drawn": 3, "lost": 3, "goals_for": 20, "goals_against": 15, "goal_difference": 5,   "points": 21}'),
+(4,  1, 6,  '{"played": 12, "won": 5, "drawn": 5, "lost": 2, "goals_for": 24, "goals_against": 11, "goal_difference": 13,  "points": 20}'),
+(12, 1, 7,  '{"played": 12, "won": 5, "drawn": 5, "lost": 2, "goals_for": 17, "goals_against": 9,  "goal_difference": 8,   "points": 20}'),
+(19, 1, 8,  '{"played": 12, "won": 5, "drawn": 3, "lost": 4, "goals_for": 14, "goals_against": 11, "goal_difference": 3,   "points": 18}'),
+(21, 1, 9,  '{"played": 12, "won": 4, "drawn": 5, "lost": 3, "goals_for": 16, "goals_against": 13, "goal_difference": 3,   "points": 17}'),
+(9,  1, 10, '{"played": 12, "won": 4, "drawn": 5, "lost": 3, "goals_for": 13, "goals_against": 15, "goal_difference": -2,  "points": 17}'),
+(7,  1, 11, '{"played": 12, "won": 5, "drawn": 1, "lost": 6, "goals_for": 22, "goals_against": 23, "goal_difference": -1,  "points": 16}'),
+(16, 1, 12, '{"played": 12, "won": 4, "drawn": 4, "lost": 4, "goals_for": 16, "goals_against": 18, "goal_difference": -2,  "points": 16}'),
+(2,  1, 13, '{"played": 12, "won": 3, "drawn": 6, "lost": 3, "goals_for": 16, "goals_against": 19, "goal_difference": -3,  "points": 15}'),
+(17, 1, 14, '{"played": 12, "won": 3, "drawn": 3, "lost": 6, "goals_for": 12, "goals_against": 17, "goal_difference": -5,  "points": 12}'),
+(11, 1, 15, '{"played": 12, "won": 3, "drawn": 3, "lost": 6, "goals_for": 17, "goals_against": 24, "goal_difference": -7,  "points": 12}'),
+(22, 1, 16, '{"played": 12, "won": 4, "drawn": 0, "lost": 8, "goals_for": 13, "goals_against": 24, "goal_difference": -11, "points": 12}'),
+(10, 1, 17, '{"played": 12, "won": 2, "drawn": 5, "lost": 5, "goals_for": 12, "goals_against": 15, "goal_difference": -3,  "points": 11}'),
+(18, 1, 18, '{"played": 12, "won": 2, "drawn": 3, "lost": 7, "goals_for": 8,  "goals_against": 19, "goal_difference": -11, "points": 9}'),
+(15, 1, 19, '{"played": 12, "won": 1, "drawn": 5, "lost": 6, "goals_for": 14, "goals_against": 27, "goal_difference": -13, "points": 8}'),
+(8,  1, 20, '{"played": 12, "won": 2, "drawn": 1, "lost": 9, "goals_for": 14, "goals_against": 30, "goal_difference": -16, "points": 7}');
